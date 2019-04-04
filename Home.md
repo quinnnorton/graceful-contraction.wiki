@@ -2,9 +2,7 @@ Welcome to the graceful-contraction wiki!
 
 # Graceful Contraction
 
-***
-
-Episode 1: What is graceful contraction?
+### Episode 1: What is graceful contraction?
 
 The first episode is going to need to explain the concept of the podcast, because it's pretty weird. and also we need to nail it down. I would think of is as learning to live sustainably and in a healthy way within our planetary boundaries, as well as our biological limits. To use less energy and material while accomplishing what we would like with less conflict. I often think of it as how do we let go without losing, which having as much as we need and leaving room fore creativity, invention, and exploration. We are often horrified by ideas like retreat, triage, or consuming less, but this is a process that can enrich our lives, if executed with wisdom.
 
