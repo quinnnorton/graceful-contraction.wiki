@@ -24,12 +24,12 @@ Why do we care about this topic?
 ***
 
 # Topics we’re in progress on
-## The Case for Retreat
+### The Case for Retreat
 https://read.dukeupress.edu/public-culture/article/28/2%20(79)/359/85821/The-Case-for-Retreat
 Greg Bloom
 Tammy Shapiro
 
-## Co-Housing
+### Co-Housing
 From Roommates to Cohousing
 This is kind of a gimme that we should probably do early because why not and it's very good Family and villiage structures were at one time very economical and resource efficient ways to live and raise children. But we traded that in for urbanization with the industrial revolution, and created the nuclear family and the contemporary class systems. How do we keep the good things, like public education, but make the structures more sustainable and healthy?
 
@@ -41,32 +41,32 @@ surveying kibbutz, communes, and warehouses.
 
 To talk to: Ben Vickers
 
-## What is scarcity/non-scarcity
-A discussion of what cost is, and what is actually expensive vs what is actually cheap Looking at both the conomic modes and what takes resources and energy, and how we price these things. Currently we live in a world where cheap things are often incredibly expensive (like healthcare) and expensive things don't reflect their cost (like fossil fuel use). How do we figure out what is actually scarce, what is actually not scarce, and what are some ideas for getting things priced appropriately?
+### What is scarcity/non-scarcity
+A discussion of what cost is, and what is actually expensive vs what is actually cheap Looking at both the economic modes and what takes resources and energy, and how we price these things. Currently we live in a world where cheap things are often incredibly expensive (like healthcare) and expensive things don't reflect their cost (like fossil fuel use). How do we figure out what is actually scarce, what is actually not scarce, and what are some ideas for getting things priced appropriately?
 
-## eWaste
+### eWaste
 
-## Consumption / “The Story of Stuff”
+### Consumption / “The Story of Stuff”
 
-## Birth Control
+### Birth Control
 
-## Aging
+### Aging
 
-## Mutual Healthcare (This might overlap with Aging?)
+### Mutual Healthcare (This might overlap with Aging?)
 Most healthcare doesn't require current medical infrastructure, but the stuff that does, really does. We used to have wise women/men who would provide village care, and while they weren't anywhere as good as what we have now, the community connection and low resource use for small issues was something laudable. How much weight could we take off medical systems by creating community knowledge and infrastructure for mutual low-level care?
 
-## Slow Travel
+### Slow Travel
 Travel is one of the most basic of human activities, how do we keep it, but do it sustainably? Travel is one of the most important human activities, but as we made it faster, we made it dangerously resource intensive. What would sustainable slow travel look like, and how would we make it work?
 
-# Topics for later
+## Topics for later
 
-## Elinor Ostom and local resource management
+### Elinor Ostom and local resource management
 
-## The Externalization of Cost
+### The Externalization of Cost
 
-## VC vs B Corp etc
+### VC vs B Corp etc
 
-## Space
+### Space
 
-## Terraforming is always local 
+### Terraforming is always local 
 Efforts to reclaim environments from climate change and habitat destruction eg (https://en.wikipedia.org/wiki/Great_Plains_Shelterbelt) (https://en.wikipedia.org/wiki/Great_Green_Wall)(We might want to talk to community/urban gardening people as well)
