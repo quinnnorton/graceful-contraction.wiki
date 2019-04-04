@@ -70,4 +70,5 @@ Travel is one of the most basic of human activities, how do we keep it, but do i
 
 ## Space
 
-## Terraforming is always local: efforts to reclaim environments from climate change and habitat destruction eg (https://en.wikipedia.org/wiki/Great_Plains_Shelterbelt) (https://en.wikipedia.org/wiki/Great_Green_Wall)(We might want to talk to community/urban gardening people as well)
+## Terraforming is always local 
+Efforts to reclaim environments from climate change and habitat destruction eg (https://en.wikipedia.org/wiki/Great_Plains_Shelterbelt) (https://en.wikipedia.org/wiki/Great_Green_Wall)(We might want to talk to community/urban gardening people as well)
