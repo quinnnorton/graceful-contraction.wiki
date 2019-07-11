@@ -41,6 +41,11 @@ surveying kibbutz, communes, and warehouses.
 
 To talk to: Ben Vickers
 
+#### Resources
+[Steven DeCaprio (Oakland squatter)](http://www.slate.com/podcasts/placemakers/squatter_helps_himself_to_home_now_helps_others_do_the_same.html)
+[Squatters on the Lower East side](https://99percentinvisible.org/episode/squatters-lower-east-side/)
+[People affected by Mortgages (PAH)](https://roarmag.org/essays/pah-human-right-housing-spain/)
+
 ### What is scarcity/non-scarcity
 A discussion of what cost is, and what is actually expensive vs what is actually cheap Looking at both the economic modes and what takes resources and energy, and how we price these things. Currently we live in a world where cheap things are often incredibly expensive (like healthcare) and expensive things don't reflect their cost (like fossil fuel use). How do we figure out what is actually scarce, what is actually not scarce, and what are some ideas for getting things priced appropriately?
 
