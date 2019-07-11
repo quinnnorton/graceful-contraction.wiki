@@ -42,8 +42,8 @@ surveying kibbutz, communes, and warehouses.
 To talk to: Ben Vickers
 
 #### Resources
-[Steven DeCaprio (Oakland squatter)]
-(http://www.slate.com/podcasts/placemakers/squatter_helps_himself_to_home_now_helps_others_do_the_same.html)
+[Steven DeCaprio - Oakland squatter](http://www.slate.com/podcasts/placemakers/squatter_helps_himself_to_home_now_helps_others_do_the_same.html)
+
 [Squatters on the Lower East side](https://99percentinvisible.org/episode/squatters-lower-east-side/)
 
 [People affected by Mortgages (PAH)](https://roarmag.org/essays/pah-human-right-housing-spain/)
