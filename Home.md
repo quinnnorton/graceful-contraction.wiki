@@ -21,6 +21,8 @@ Who the fuck are we?
 
 Why do we care about this topic?
 
+About global management, not climate change.
+
 ***
 
 # Topics we’re in progress on
@@ -77,3 +79,30 @@ Travel is one of the most basic of human activities, how do we keep it, but do i
 
 ### Terraforming is always local 
 Efforts to reclaim environments from climate change and habitat destruction eg (https://en.wikipedia.org/wiki/Great_Plains_Shelterbelt) (https://en.wikipedia.org/wiki/Great_Green_Wall)(We might want to talk to community/urban gardening people as well)
+
+### Global coordinat8ion of a single unit of infrastructure
+Bananas dovetailed into oil, or managing a resource on a global level
+
+### The cold chain
+Over distance and time
+(after slow travel)
+Emergent property of global management, like shipping things with Coca-Cola bottles
+
+### Sustainable trade
+
+### What defines a city?
+(after coliving, street living)
+
+### Containers
+Podcast on containers in Oakland
+Tim Maly
+
+## Groupings
+### Responding
+* Case for retreat
+### Both
+* Cohousing
+### Taking control - terraforming the planet back, coordinating to save/reduce use of a resource
+* Carbon removal
+* Coordinated land use
+* Reforestation
